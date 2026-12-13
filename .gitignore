@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+runs/
+.venv/
+Joveo_Talent_Agent_Assessment.pdf

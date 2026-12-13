@@ -1,0 +1,36 @@
+---
+config:
+  flowchart:
+    curve: linear
+---
+graph TD;
+	__start__([<p>__start__</p>]):::first
+	assess(assess)
+	clarify(clarify)
+	plan(plan)
+	approve_plan(approve_plan)
+	fetch(fetch)
+	broaden(broaden)
+	prepare_analysis(prepare_analysis)
+	extract_skills(extract_skills)
+	aggregate(aggregate)
+	write_brief(write_brief)
+	__end__([<p>__end__</p>]):::last
+	__start__ --> assess;
+	aggregate --> write_brief;
+	approve_plan --> fetch;
+	assess -.-> clarify;
+	assess -.-> plan;
+	broaden --> fetch;
+	clarify --> assess;
+	extract_skills --> aggregate;
+	fetch -.-> broaden;
+	fetch -.-> prepare_analysis;
+	plan -.-> approve_plan;
+	plan -.-> fetch;
+	prepare_analysis -.-> aggregate;
+	prepare_analysis -.-> extract_skills;
+	write_brief --> __end__;
+	classDef default fill:#f2f0ff,line-height:1.2
+	classDef first fill-opacity:0
+	classDef last fill:#bfb6fc

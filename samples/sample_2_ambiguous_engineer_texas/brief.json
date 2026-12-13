@@ -1,0 +1,411 @@
+{
+  "role": "Software Engineer",
+  "location": "Austin, Texas",
+  "summary": "The market for Software Engineer in Austin, Texas shows strong recent activity with 57 relevant postings in Austin, Texas over the last 30 days and a median posting age 1.1 days, 91% posted in the last 14 days. Compensation is disclosed in 39% of roles, featuring a median of USD 170,000 and a band of USD 151,700 to USD 195,962. Top hiring organizations include Visa (12), Oracle (8), Oracle Corporation (3).",
+  "insights": [
+    {
+      "dimension": "demand",
+      "finding": "57 relevant postings in Austin, Texas over the last 30 days (206 fetched, 164 after removing duplicates, 57 matched the title).",
+      "confidence": "High",
+      "confidence_reason": "57 postings (High >= 30, Medium >= 10)",
+      "n_postings": 57,
+      "evidence_job_ids": [
+        "6000452337",
+        "6000450672",
+        "6000390937",
+        "6000390924",
+        "6000390895"
+      ]
+    },
+    {
+      "dimension": "demand",
+      "finding": "Postings are fresh: median posting age 1.1 days, 91% posted in the last 14 days.",
+      "confidence": "High",
+      "confidence_reason": "57 postings (High >= 30, Medium >= 10)",
+      "n_postings": 57,
+      "evidence_job_ids": [
+        "6000452337",
+        "6000450672",
+        "6000390937",
+        "6000390924",
+        "6000390895"
+      ]
+    },
+    {
+      "dimension": "demand",
+      "finding": "Top hiring employers: Visa (12), Oracle (8), Oracle Corporation (3); the top three account for 40% of postings across 34 employers.",
+      "confidence": "High",
+      "confidence_reason": "57 postings (High >= 30, Medium >= 10)",
+      "n_postings": 57,
+      "evidence_job_ids": [
+        "6000452337",
+        "6000450672",
+        "6000390937",
+        "6000390924",
+        "6000390895"
+      ]
+    },
+    {
+      "dimension": "compensation",
+      "finding": "Median disclosed pay is USD 170,000 per year (middle 50%: USD 151,700 to USD 195,962) across 22 postings; 39% of relevant postings disclose pay (35 job-board estimates ignored). Employers that omit pay may pay differently.",
+      "confidence": "Medium",
+      "confidence_reason": "22 postings (High >= 30, Medium >= 10)",
+      "n_postings": 22,
+      "evidence_job_ids": [
+        "6000450672",
+        "5999796657",
+        "5999416543",
+        "5999404495",
+        "5999301325"
+      ]
+    },
+    {
+      "dimension": "skills",
+      "finding": "Most requested skills (share of 57 postings, counted once per posting; 49 enriched with full website descriptions): Java (40%), Python (30%), AWS (23%), JavaScript (19%), React (18%), TypeScript (16%), C# (14%), Go (14%).",
+      "confidence": "High",
+      "confidence_reason": "57 postings (High >= 30, Medium >= 10)",
+      "n_postings": 57,
+      "evidence_job_ids": [
+        "6000452337",
+        "5999928911",
+        "5999928661",
+        "5999928716",
+        "5999928602"
+      ]
+    }
+  ],
+  "recommendations": {
+    "job_title": "Software Engineer",
+    "salary_band": {
+      "currency": "USD",
+      "period": "year",
+      "low": 151700,
+      "median": 170000,
+      "high": 195962,
+      "basis": "middle 50% of 22 disclosed salaries, annualised"
+    },
+    "lead_skills": [
+      "Java",
+      "Python",
+      "AWS",
+      "JavaScript",
+      "React",
+      "TypeScript"
+    ]
+  },
+  "hiring_outlook": {
+    "rating": "Competitive",
+    "reason": "Based on demand-side data only showing multiple active employers chasing the same profile, pay disclosure, and high posting recency.",
+    "confidence": "Medium"
+  },
+  "run_notes": {
+    "questions_asked": [
+      {
+        "question": "What engineering discipline (e.g. software, mechanical)?",
+        "answer": "Software engineer"
+      },
+      {
+        "question": "Which city in Texas?",
+        "answer": "Austin"
+      }
+    ],
+    "postings_fetched": 206,
+    "postings_relevant": 57,
+    "postings_analysed": 57,
+    "search_retries": 0,
+    "assumptions": [
+      "Assumed standard software engineering discipline based on clarification.",
+      "Targeting Austin city metro area based on clarification.",
+      "Fetched full job descriptions directly from posting websites for 49 of 57 postings."
+    ],
+    "warnings": []
+  },
+  "metrics": {
+    "demand": {
+      "n_relevant": 57,
+      "n_employers": 34,
+      "top_employers": [
+        {
+          "employer": "Visa",
+          "postings": 12
+        },
+        {
+          "employer": "Oracle",
+          "postings": 8
+        },
+        {
+          "employer": "Oracle Corporation",
+          "postings": 3
+        },
+        {
+          "employer": "Maximus",
+          "postings": 2
+        },
+        {
+          "employer": "GoodLeap",
+          "postings": 2
+        },
+        {
+          "employer": "Amazon",
+          "postings": 2
+        },
+        {
+          "employer": "Deloitte",
+          "postings": 1
+        },
+        {
+          "employer": "Fathom Management LLC",
+          "postings": 1
+        },
+        {
+          "employer": "Indeed",
+          "postings": 1
+        },
+        {
+          "employer": "Ford Motor Company",
+          "postings": 1
+        }
+      ],
+      "top3_share": 0.404,
+      "median_age_days": 1.1,
+      "share_last_7d": 0.877,
+      "share_last_14d": 0.912,
+      "evidence_job_ids": [
+        "6000452337",
+        "6000450672",
+        "6000390937",
+        "6000390924",
+        "6000390895"
+      ]
+    },
+    "compensation": {
+      "currency": "USD",
+      "period": "year",
+      "n_disclosed": 22,
+      "disclosure_share": 0.386,
+      "n_predicted_ignored": 35,
+      "n_outliers_excluded": 0,
+      "n_converted": 0,
+      "n_used": 22,
+      "p25": 151700,
+      "median": 170000,
+      "p75": 195962,
+      "min": 97150,
+      "max": 520000,
+      "dispersion": 0.26,
+      "evidence_job_ids": [
+        "6000450672",
+        "5999796657",
+        "5999416543",
+        "5999404495",
+        "5999301325"
+      ]
+    },
+    "skills": [
+      {
+        "skill": "Java",
+        "postings": 23,
+        "share": 0.404,
+        "evidence_job_ids": [
+          "6000452337",
+          "5999928911",
+          "5999928661",
+          "5999928716",
+          "5999928602"
+        ]
+      },
+      {
+        "skill": "Python",
+        "postings": 17,
+        "share": 0.298,
+        "evidence_job_ids": [
+          "5999928911",
+          "5999928661",
+          "5999928602",
+          "5999925945",
+          "5999906028"
+        ]
+      },
+      {
+        "skill": "AWS",
+        "postings": 13,
+        "share": 0.228,
+        "evidence_job_ids": [
+          "6000450672",
+          "5999928581",
+          "5999925945",
+          "5999916860",
+          "5999906028"
+        ]
+      },
+      {
+        "skill": "JavaScript",
+        "postings": 11,
+        "share": 0.193,
+        "evidence_job_ids": [
+          "5999928911",
+          "5999906028",
+          "5999249844",
+          "5999247799",
+          "5999247402"
+        ]
+      },
+      {
+        "skill": "React",
+        "postings": 10,
+        "share": 0.175,
+        "evidence_job_ids": [
+          "5999928819",
+          "5999928602",
+          "5999906028",
+          "5999028462",
+          "5996742186"
+        ]
+      },
+      {
+        "skill": "TypeScript",
+        "postings": 9,
+        "share": 0.158,
+        "evidence_job_ids": [
+          "5999928911",
+          "5999928602",
+          "5999906028",
+          "5999307225",
+          "5996890207"
+        ]
+      },
+      {
+        "skill": "C#",
+        "postings": 8,
+        "share": 0.14,
+        "evidence_job_ids": [
+          "6000450672",
+          "5999307225",
+          "5999249844",
+          "5996742186",
+          "5994795620"
+        ]
+      },
+      {
+        "skill": "Go",
+        "postings": 8,
+        "share": 0.14,
+        "evidence_job_ids": [
+          "5999928568",
+          "5999906028",
+          "5999648599",
+          "5999600918",
+          "5999249258"
+        ]
+      },
+      {
+        "skill": "Kubernetes",
+        "postings": 8,
+        "share": 0.14,
+        "evidence_job_ids": [
+          "5999916860",
+          "5999906028",
+          "5999648599",
+          "5999600918",
+          "5999307225"
+        ]
+      },
+      {
+        "skill": "Git",
+        "postings": 7,
+        "share": 0.123,
+        "evidence_job_ids": [
+          "6000450672",
+          "5999928911",
+          "5999928568",
+          "5999906028",
+          "5999796657"
+        ]
+      },
+      {
+        "skill": "NET",
+        "postings": 7,
+        "share": 0.123,
+        "evidence_job_ids": [
+          "6000450672",
+          "5999307225",
+          "5999249844",
+          "5999247880",
+          "5994795620"
+        ]
+      },
+      {
+        "skill": "SQL",
+        "postings": 7,
+        "share": 0.123,
+        "evidence_job_ids": [
+          "5999928911",
+          "5999928819",
+          "5999928661",
+          "5999928602",
+          "5999906419"
+        ]
+      },
+      {
+        "skill": "Linux",
+        "postings": 7,
+        "share": 0.123,
+        "evidence_job_ids": [
+          "5999928716",
+          "5999928581",
+          "5999906028",
+          "5999796657",
+          "5999249844"
+        ]
+      },
+      {
+        "skill": "PostgreSQL",
+        "postings": 7,
+        "share": 0.123,
+        "evidence_job_ids": [
+          "5999928581",
+          "5999916860",
+          "5999648599",
+          "5999248753",
+          "5996890207"
+        ]
+      },
+      {
+        "skill": "REST APIs",
+        "postings": 6,
+        "share": 0.105,
+        "evidence_job_ids": [
+          "6000450672",
+          "5999928581",
+          "5999249844",
+          "5999249878",
+          "5996890207"
+        ]
+      }
+    ],
+    "n_skill_analysed": 57,
+    "desc_truncated": false,
+    "skill_sources": {
+      "llm": 57,
+      "lexicon": 0
+    },
+    "search": {
+      "raw_fetched": 206,
+      "unique": 164,
+      "retries": 0,
+      "location": "Austin, Texas",
+      "country": "us",
+      "days": 30,
+      "n_full_descriptions": 49
+    },
+    "display": {
+      "volume": "57 relevant postings in Austin, Texas over the last 30 days",
+      "recency": "median posting age 1.1 days, 91% posted in the last 14 days",
+      "employers": "Visa (12), Oracle (8), Oracle Corporation (3)",
+      "median": "USD 170,000",
+      "band": "USD 151,700 to USD 195,962",
+      "disclosure": "39%",
+      "skills": "Java (40%), Python (30%), AWS (23%), JavaScript (19%), React (18%), TypeScript (16%), C# (14%), Go (14%)"
+    }
+  }
+}
